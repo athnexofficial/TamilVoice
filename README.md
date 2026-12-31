@@ -2,6 +2,10 @@
 
 A privacy-first, **100% offline** Android app that listens to Tamil speech and transcribes it in real time using [Telegram TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) (`ta-te-kn-ml.tzf`, INT4 Zipformer).
 
+## Download APK
+
+- **Direct Download**: [`TamilVoice-v1.0.0-debug.apk`](https://github.com/athnexofficial/TamilVoice/raw/main/apk/TamilVoice-v1.0.0-debug.apk) (61 MB, Android 7.0+, `arm64-v8a` / `armeabi-v7a` / `x86_64`)
+
 ## Zero Internet Guarantee
 
 - `AndroidManifest.xml` declares **only** `android.permission.RECORD_AUDIO` — **no `INTERNET` permission**.
